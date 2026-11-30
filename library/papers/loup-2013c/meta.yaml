@@ -1,0 +1,20 @@
+id: loup-2013c
+title: "The Analysis of Barcelo,Finazzi and Liberati applied to both Alcubierre and Natario Warp Drive Spacetimes: Horizons,Infinite Doppler Blueshifts and Quantum Instabilities(Natario <> Alcubierre)"
+authors:
+  - "Fernando Loup"
+year: 2013
+venue: "HAL"
+doi: null
+arxiv: null
+source: https://openalex.org/W2156663238
+language: en
+subsystems: [G, Q]
+kind: restriccion
+license: unknown
+fulltext: false
+translations: []
+verified: false
+harvest: openalex
+cited_by: 0
+cites_seeds: [alcubierre-1994, everett-roman-1997, finazzi-2009, hiscock-1997, lobo-visser-2004, mcmonigal-2012, natario-2002, pfenning-ford-1997]
+relevance: alta

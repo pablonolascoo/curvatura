@@ -1,0 +1,20 @@
+id: fedi-2016b
+title: "A superfluid Theory of Everything?"
+authors:
+  - "Marco Fedi"
+year: 2016
+venue: "HAL"
+doi: null
+arxiv: null
+source: https://openalex.org/W2489750962
+language: en
+subsystems: [G]
+kind: solucion
+license: CC-BY-4.0
+fulltext: false
+translations: []
+verified: false
+harvest: openalex
+cited_by: 11
+cites_seeds: [barcelo-2011]
+relevance: media
