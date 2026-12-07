@@ -1,0 +1,20 @@
+id: loup-2015f
+title: "Two new warp drive equations based on parallel 3 + 1 ADM formalisms in contravariant and covariant forms applied to the Natario spacetime geometry"
+authors:
+  - "Fernando Loup"
+year: 2015
+venue: "HAL"
+doi: null
+arxiv: null
+source: https://openalex.org/W2117196758
+language: en
+subsystems: [G]
+kind: solucion
+license: unknown
+fulltext: false
+translations: []
+verified: false
+harvest: openalex
+cited_by: 0
+cites_seeds: [alcubierre-1994, natario-2002]
+relevance: alta

@@ -1,0 +1,25 @@
+id: chen-2026e
+title: "Observation of Curvature-Controlled Spatial Phase Separation in a Momentum-State Lattice"
+authors:
+  - "Chen Chen"
+  - "Peng Zhu"
+  - "S. Ma"
+  - "Dezhou Deng"
+  - "Peng Chen"
+year: 2026
+venue: "arXiv"
+doi: 10.48550/arxiv.2611.41835
+arxiv: "2611.41835"
+source: https://arxiv.org/abs/2611.41835
+language: en
+subsystems: [G]
+kind: solucion
+license: CC-BY-4.0
+fulltext: false
+translations: []
+verified: false
+harvest: openalex
+cited_by: 0
+cites_seeds: [barcelo-2011]
+countries: [CN]
+relevance: media

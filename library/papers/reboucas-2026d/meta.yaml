@@ -1,0 +1,22 @@
+id: reboucas-2026d
+title: "Optical appearance of radially stable quantum-improved thin-shell wormholes supported by cosmic Chaplygin gases"
+authors:
+  - "Jonathan Alves Rebouças"
+  - "Edson Otoniel"
+year: 2026
+venue: "arXiv"
+doi: 10.48550/arxiv.2611.41726
+arxiv: "2611.41726"
+source: https://arxiv.org/abs/2611.41726
+language: en
+subsystems: [G, S]
+kind: solucion
+license: unknown
+fulltext: false
+translations: []
+verified: false
+harvest: openalex
+cited_by: 1
+cites_seeds: [ford-roman-1996]
+countries: [BR]
+relevance: media

@@ -1,0 +1,22 @@
+id: zayats-2017b
+title: "Warp drive - superluminal travel"
+authors:
+  - "G. Zayats"
+  - "R. Privada"
+  - "O. M. Boyarkin"
+year: 2017
+venue: "BSU Digital Library (Belarusian State University)"
+doi: null
+arxiv: null
+source: https://openalex.org/W3011260884
+language: en
+subsystems: [G]
+kind: solucion
+license: unknown
+fulltext: false
+translations: []
+verified: false
+harvest: openalex
+cited_by: 0
+cites_seeds: [alcubierre-1994]
+relevance: alta

@@ -1,0 +1,25 @@
+id: doukas-2014c
+title: "Gravitational parameter estimation in a waveguide"
+authors:
+  - "Jason Doukas"
+  - "Luke Westwood"
+  - "Daniele Faccio"
+  - "Andrea Di Falco"
+  - "Ivette Fuentes"
+year: 2014
+venue: "Physical review. D. Particles, fields, gravitation, and cosmology/Physical review. D. Particles and fields"
+doi: 10.1103/physrevd.90.024022
+arxiv: "1403.4855"
+source: https://arxiv.org/abs/1403.4855
+language: en
+subsystems: [G]
+kind: solucion
+license: unknown
+fulltext: false
+translations: []
+verified: false
+harvest: openalex
+cited_by: 12
+cites_seeds: [barcelo-2011]
+countries: [GB]
+relevance: media

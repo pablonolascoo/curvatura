@@ -1,0 +1,22 @@
+id: loup-2013l
+title: "Numerical Integration of the Negative Energy Density in the Natario Warp Drive Spacetime using $3$ different Natario Shape Functions"
+authors:
+  - "Fernando Loup"
+  - "Residencia Estudantes"
+  - "Universitas Lisboa Portugal"
+year: 2013
+venue: "HAL"
+doi: null
+arxiv: null
+source: https://openalex.org/W1603512494
+language: en
+subsystems: [G]
+kind: numerico
+license: unknown
+fulltext: false
+translations: []
+verified: false
+harvest: openalex
+cited_by: 0
+cites_seeds: [alcubierre-1994, everett-roman-1997, mcmonigal-2012, natario-2002, pfenning-ford-1997]
+relevance: alta

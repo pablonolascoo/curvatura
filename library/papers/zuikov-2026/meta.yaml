@@ -1,0 +1,21 @@
+id: zuikov-2026
+title: "Gravity and Optical Geometry: A Blind Derivation in the Determinantal S² Sigma Model"
+authors:
+  - "Vladimir Zuikov"
+year: 2026
+venue: "Zenodo (CERN European Organization for Nuclear Research)"
+doi: 10.5281/zenodo.24790699
+arxiv: null
+source: https://doi.org/10.5281/zenodo.24790699
+language: en
+subsystems: [G]
+kind: solucion
+license: CC-BY-4.0
+fulltext: false
+translations: []
+verified: false
+harvest: openalex
+cited_by: 1
+cites_seeds: [barcelo-2011]
+countries: []
+relevance: media

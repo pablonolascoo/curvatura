@@ -1,0 +1,22 @@
+id: shoshany-2026
+title: "Time Travel Paradoxes and Entangled Timelines"
+authors:
+  - "Barak Shoshany"
+  - "Zipora Stober"
+year: 2026
+venue: "Entropy"
+doi: 10.3390/e28121300
+arxiv: "2303.07635"
+source: https://arxiv.org/abs/2303.07635
+language: en
+subsystems: [G]
+kind: solucion
+license: CC-BY-4.0
+fulltext: false
+translations: []
+verified: false
+harvest: openalex
+cited_by: 6
+cites_seeds: [alcubierre-1994]
+countries: [CA, US]
+relevance: media

@@ -1,0 +1,20 @@
+id: perniciano-2016e
+title: "Modified Alcubierre Warp Drive II"
+authors:
+  - "Gianluca Perniciano"
+year: 2016
+venue: "HAL"
+doi: null
+arxiv: null
+source: https://openalex.org/W4306316728
+language: en
+subsystems: [G]
+kind: solucion
+license: unknown
+fulltext: false
+translations: []
+verified: false
+harvest: openalex
+cited_by: 1
+cites_seeds: [alcubierre-1994, finazzi-2009, ford-roman-1996, hiscock-1997, lobo-visser-2004, pfenning-ford-1997, vandenbroeck-1999]
+relevance: alta
