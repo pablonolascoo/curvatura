@@ -1,0 +1,21 @@
+id: perniciano-2016f
+title: "Modified Alcubierre Warp Drive III"
+authors:
+  - "Gianluca Perniciano"
+year: 2016
+venue: "HAL"
+doi: 10.5281/zenodo.11556753
+arxiv: null
+source: https://doi.org/10.5281/zenodo.11556753
+language: en
+subsystems: [G]
+kind: solucion
+license: unknown
+fulltext: false
+translations: []
+verified: false
+harvest: openalex
+cited_by: 0
+cites_seeds: [alcubierre-1994, finazzi-2009, hiscock-1997, lobo-visser-2004, pfenning-ford-1997, vandenbroeck-1999]
+countries: [IT]
+relevance: alta

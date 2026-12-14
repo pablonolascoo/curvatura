@@ -1,0 +1,24 @@
+id: marchi-2026
+title: "Probing Black Hole Spacetimes: Wavepacket Distortions and Interference in Optical Analogues"
+authors:
+  - "Edoardo Marchi"
+  - "Vlad Carasel"
+  - "George-Alexandru Oprea"
+  - "Toma Niculica"
+  - "A. Couairon"
+year: 2026
+venue: "HAL"
+doi: null
+arxiv: null
+source: https://openalex.org/W7239936174
+language: en
+subsystems: [G, V]
+kind: analogo
+license: CC-BY-4.0
+fulltext: false
+translations: []
+verified: false
+harvest: openalex
+cited_by: 0
+cites_seeds: [barcelo-2011]
+relevance: media

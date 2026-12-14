@@ -1,0 +1,60 @@
+id: lelli-2026
+title: "The MOND research program: A white paper on status and prospects"
+authors:
+  - "Federico Lelli"
+  - "Luc Blanchet"
+  - "Françoise Combes"
+  - "W. J. G. de Blok"
+  - "Harry Desmond"
+  - "Antonaldo Diaferio"
+  - "Benoît Famaey"
+  - "Jonathan Freundlich"
+  - "Stacy McGaugh"
+  - "Mordehai Milgrom"
+  - "Tobias Mistele"
+  - "Marcel S. Pawlowski"
+  - "Elena Asencio"
+  - "Will Barker"
+  - "Michal Bílek"
+  - "Anthony G. A. Brown"
+  - "Graeme Candlish"
+  - "Kyu‐Hyun Chae"
+  - "Øyvind Christiansen"
+  - "Pierfrancesco Di Cintio"
+  - "Francis Duey"
+  - "Amel Durakovic"
+  - "Stephan W. H. Eijt"
+  - "S. Ettori"
+  - "Eanna Flanagan"
+  - "Hosein Haghi"
+  - "Christopher Harvey-Hawes"
+  - "Akram Hasani Zoonozi"
+  - "Konstantin Haubner"
+  - "Aurélien Hees"
+  - "X. Hernández"
+  - "Michael Hilker"
+  - "Zichen Hua"
+  - "Mark Huisjes"
+  - "Mariana P. Júlio"
+  - "Jamie Kanehisa"
+  - "Tahere Kashfi"
+  - "Anastasiia Lazutkina"
+  - "Steffen Mieske"
+  - "Cezary Migaszewski"
+year: 2026
+venue: "arXiv"
+doi: 10.48550/arxiv.2612.15663
+arxiv: "2612.15663"
+source: https://arxiv.org/abs/2612.15663
+language: en
+subsystems: [G]
+kind: solucion
+license: unknown
+fulltext: false
+translations: []
+verified: false
+harvest: openalex
+cited_by: 0
+cites_seeds: [barcelo-2011]
+countries: [IT, FR, DE, GB, US, CZ]
+relevance: media

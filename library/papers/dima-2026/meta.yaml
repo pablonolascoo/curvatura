@@ -1,0 +1,22 @@
+id: dima-2026
+title: "Nonlinear dynamics of black-hole microstates"
+authors:
+  - "Alexandru Dima"
+  - "Marco Melis"
+  - "Paolo Pani"
+year: 2026
+venue: "arXiv:2612.13853"
+doi: null
+arxiv: "2612.13853"
+source: https://arxiv.org/abs/2612.13853
+language: en
+subsystems: [G, E, D, Q, V]
+kind: numerico
+license: unknown
+fulltext: false
+translations: []
+verified: true
+harvest: arxiv
+cited_by: 0
+countries: [IT, PT]
+relevance: baja

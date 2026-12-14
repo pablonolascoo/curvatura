@@ -1,0 +1,25 @@
+id: kim-2026b
+title: "WavNAF: Learning Wave Propagation Priors for Neural Acoustic Fields"
+authors:
+  - "Taeho Kim"
+  - "Hyunjun Kim"
+  - "Minkyu Lee"
+  - "SuBeen Lee"
+  - "Inkyu An"
+  - "Jae-Pil Heo"
+year: 2026
+venue: "arXiv:2612.08113"
+doi: null
+arxiv: "2612.08113"
+source: https://arxiv.org/abs/2612.08113
+language: en
+subsystems: [G, S, V]
+kind: experimental
+license: unknown
+fulltext: false
+translations: []
+verified: true
+harvest: arxiv
+cited_by: 0
+countries: [KR]
+relevance: media
